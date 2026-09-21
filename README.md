@@ -161,3 +161,8 @@ Runtime may ignore Dockerfile HEALTHCHECK; externally verify web health and actu
 - [Aiven ClickHouse versions](https://aiven.io/docs/products/clickhouse/howto/manage-clickhouse-versions)
 - [Aiven ClickHouse limitations](https://aiven.io/docs/products/clickhouse/reference/limitations)
 - [Aiven Runtime Compose manifests](https://aiven.io/docs/products/runtime/manifest-files/compose-files)
+
+## License
+
+The template code in this repository is licensed under the [MIT License](LICENSE).
+Third-party applications, dependencies and container images retain their own licenses.
